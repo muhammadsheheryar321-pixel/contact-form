@@ -1,0 +1,80 @@
+/* Sabhi elements ka default margin aur padding remove karte hain aur box sizing fix karte hain */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Ye ensure karta hai ke width me padding aur border bhi include ho */
+  font-family: 'Poppins', sans-serif; /* Google font "Poppins" use ho raha hai */
+}
+
+/* Body ke liye styling */
+body {
+  background: linear-gradient(145deg, #1e3c72, #2a5298); /* Background me gradient color */
+  height: 100vh; /* Puri screen ki height cover kare */
+  display: flex; /* Center karne ke liye flexbox use kar rahe hain */
+  align-items: center; /* Vertical center */
+  justify-content: center; /* Horizontal center */
+}
+
+/* Contact form ke liye outer box design */
+.contact-box {
+  background-color: #253b80; /* Box ka andar ka color (dark blue) */
+  padding: 40px 50px; /* Box ke andar ka space (top-bottom 40px, left-right 50px) */
+  border: 4px solid #00aaff; /* Bahar ek blue border */
+  border-radius: 10px; /* Corners ko rounded bana deta hai */
+  width: 380px; /* Box ki fixed width */
+  text-align: center; /* Sare text ko center me align karta hai */
+  color: white; /* Text ka color white */
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3); /* Halki si shadow box ke niche */
+}
+
+/* Heading (CONTACT US) ke liye style */
+.contact-box h2 {
+  font-size: 28px; /* Text size bada */
+  margin-bottom: 10px; /* Heading ke neeche thoda gap */
+  font-weight: 700; /* Text ko bold banata hai */
+}
+
+/* Paragraph (description text) ke liye styling */
+.contact-box p {
+  font-size: 13px; /* Chhoti font size */
+  color: #c9d6ff; /* Halka blue-white color */
+  margin-bottom: 30px; /* Paragraph ke neeche space */
+  line-height: 1.5; /* Line ke beech me spacing */
+}
+
+/* Input fields aur textarea dono ke liye common style */
+form input,
+form textarea {
+  width: 100%; /* Full width lete hain */
+  border: none; /* Normal border hata diya */
+  border-bottom: 2px solid #00aaff; /* Sirf neeche ek blue line (underline jaisi) */
+  background: transparent; /* Background transparent */
+  color: #fff; /* Text ka color white */
+  margin-bottom: 25px; /* Har field ke neeche gap */
+  padding: 8px 0; /* Text aur line ke beech thoda space */
+  font-size: 14px; /* Font thoda chhota */
+  outline: none; /* Focus hone par blue outline hat jati hai */
+  transition: 0.3s; /* Smooth transition jab color change hota hai */
+}
+
+/* Jab input ya textarea me click karte hain (focus hota hai) */
+form input:focus,
+form textarea:focus {
+  border-bottom: 2px solid #00ddff; /* Neeche wali line ka color thoda bright blue ho jata hai */
+}
+
+/* Submit button ke liye styling */
+form button {
+  width: 130px; /* Button ki width */
+  padding: 10px 0; /* Upar niche thoda space */
+  border: 2px solid #fff; /* White border */
+  background: transparent; /* Transparent background */
+  color: #fff; /* White text */
+  font-size: 14px; /* Medium size font */
+  font-weight: 600; /* Thoda bold text */
+  cursor: pointer; /* Mouse pointer change ho jata hai (hand icon) */
+  border-radius: 4px; /* Button ke corners rounded */
+  transition: 0.3s; /* Hover hone par smooth effect */
+}
+
+/* Jab m*
